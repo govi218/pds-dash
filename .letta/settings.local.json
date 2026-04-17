@@ -1,0 +1,13 @@
+{
+  "lastAgent": "agent-7edf1724-28b3-422c-a579-91b6508a7046",
+  "sessionsByServer": {
+    "api.letta.com": {
+      "agentId": "agent-7edf1724-28b3-422c-a579-91b6508a7046",
+      "conversationId": "conv-feeff520-0e75-48e9-8ecf-dfaa6ea0a06b"
+    }
+  },
+  "lastSession": {
+    "agentId": "agent-7edf1724-28b3-422c-a579-91b6508a7046",
+    "conversationId": "conv-feeff520-0e75-48e9-8ecf-dfaa6ea0a06b"
+  }
+}

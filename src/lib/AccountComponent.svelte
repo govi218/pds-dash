@@ -1,7 +1,12 @@
 <script lang="ts">
   import type { AccountMetadata } from "./pdsfetch";
-  const { account }: { account: AccountMetadata } = $props();
   import { Config } from "../../config";
+
+  let {
+    account,
+  }: {
+    account: AccountMetadata;
+  } = $props();
 </script>
 
 <a id="link" href="{Config.FRONTEND_URL}/profile/{account.did}">
@@ -24,5 +29,4 @@
 </a>
 
 <style>
-
 </style>
